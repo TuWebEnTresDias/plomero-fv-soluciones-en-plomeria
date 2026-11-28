@@ -202,6 +202,7 @@ h1 em { color: #72d1ed; font-style: normal; }
 .coverage-layout { display: grid; grid-template-columns: 1fr .8fr; gap: 2rem; align-items: center; }
 .coverage-layout h2 { max-width: 13ch; margin-bottom: 0; }
 .coverage-copy { padding-left: clamp(1.3rem, 3vw, 2.5rem); border-left: 3px solid #83d5ec; }
+.coverage-note { display: block; margin-top: .75rem; color: var(--blue-dark); font-size: .94rem; font-weight: 700; }
 
 .contact-section { padding-top: 0; background: #fff; }
 .contact-panel {
