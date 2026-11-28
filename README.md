@@ -11,8 +11,9 @@ Sitio estático para GitHub Pages, adaptado a partir de la demo compartida con e
 - Conexiones de lavarropas, lavavajillas y termotanques.
 - No realiza trabajos de cloacas.
 - Contacto por WhatsApp.
+- Imágenes de trabajos en una mochila de inodoro y en la grifería de un bidet.
 
-Las dos fotos locales corresponden a imágenes publicadas en la ficha del negocio y cuentan con autorización de uso para esta web. Se sirven desde `images/` para evitar dependencias externas.
+Las dos fotos locales corresponden a imágenes publicadas en la ficha del negocio y cuentan con autorización de uso para esta web. Se sirven desde `images/` para evitar dependencias externas; la foto vertical está encuadrada sin deformación.
 
 ## Estado y mantenimiento
 
