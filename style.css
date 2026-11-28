@@ -162,6 +162,8 @@ h1 em { color: #72d1ed; font-style: normal; }
 .section-heading h2, .work-copy h2, .coverage-layout h2, .contact-panel h2 { margin-bottom: 1rem; font-size: clamp(2.55rem, 4.7vw, 4.25rem); line-height: 1.05; }
 .section-heading > p:last-child, .work-copy > p:not(.eyebrow), .coverage-copy { max-width: 47ch; margin-bottom: 0; color: var(--muted); font-size: 1.05rem; }
 .service-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; }
+.service-card:nth-child(4) { grid-column: 2 / span 2; }
+.service-card:nth-child(5) { grid-column: 4 / span 2; }
 .service-card {
   display: flex;
   grid-column: span 2;
